@@ -1,0 +1,6 @@
+{
+  "name": "Mushaf — 604-Page Madinah Quran Reader",
+  "description": "Authentic 604-page Madinah Mushaf reader designed as a Free4Talk External App with Hafs, Warsh, and Qaloon riwayat, full navigation, search, bookmarks, and live OWNER/GUEST synchronization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
